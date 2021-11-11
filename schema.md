@@ -14,5 +14,34 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 ## products
-## review
-## user's cart
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `product name`       | string    | not null                       |
+| `buyer_id`          | integer   | not null, indexed, foreign key |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
++ `buyer_id` references `users`  
++ `seller_id` references `users`  
++ `product_id` references `products`
+## reviews
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `product_id`         | string    | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
++ `user_id` references `users`  
++ `product_id` references `products`
+## user's cart 
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `product_id`         | string    | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
++ `user_id` references `users`  
++ `product_id` references `products`
