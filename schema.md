@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## users
-| Header 1  | Another header here | This is a long header |
+| column name | date type | details |
 | --------  | ------------------- | --------------------- |
 | Some data | Some more data      | data                  | 
 | data      | Some long data here | more data             | 
