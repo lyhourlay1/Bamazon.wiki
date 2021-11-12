@@ -1,3 +1,20 @@
-javascripts
-
-https://github.com/appacademy/bluebird/wiki/schema#postgres-database-schema
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `ProductIndex`
+    + `ProductIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ProductIndex`
+    + `ProductIndexItem`
++ `/products/new`
+  + `ProductForm`
++ `/products/:productId`
+  + `ProductShow`
++ `/products/:productId/edit`
+  + `ProductForm`
