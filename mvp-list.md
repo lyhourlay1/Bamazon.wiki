@@ -31,12 +31,12 @@ Bamazon, an Amazon clone, is online shopping site that allows user to sell and b
   + Logged in users can add/remove the review into the cart
   + Logged in users can edit the content of the review
 
-### 5. Dashboard and Profile (04/11/2018, 1 day)
+### 6. Dashboard and Profile (04/11/2018, 1 day)
   + Users have a private dashboard of cart and recent orders
   + Users have a public profile of their own product that are put on sales
 
-### 6. Search Users (04/12/2018, 1 day)
+### 7. Search Users (04/12/2018, 1 day)
   + Users can search for product through text to see the product information
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 8. Production README (04/13/2018, 0.5 days)
 
