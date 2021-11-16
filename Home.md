@@ -1,4 +1,7 @@
 Welcome to the Bamazon wiki!
+
+Bamazon allows you to buy, sell, and review products online after creating an account. 
+
 # Bamazon Design Documents
 [Bamazon Live](https://www.youtube.com/watch?v=VYsdYzmAvHA)
 
