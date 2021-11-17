@@ -33,5 +33,9 @@
 + `PATCH /api/reviews/:id` - edit the edit info
 + `DELETE /api/reviews/:id` - remove the review from site
 
-
-Note: cart does not include a `GET` route because we will have these routes render the `api/carts/show.json.jbuilder` view. See [Sample State](sample-state). 
+### `transactions`
++ `GET /api/transactions ` - returns all transactions 
++ `GET /api/transactions/:id` - returns a specific transaction
++ `POST /api/transactions ` - creates a transaction 
+ 
+Note: cart does not include a `GET` route because we will have these routes render the `api/carts/show.json.jbuilder` view. See [Sample State](sample-state). transactions cannot be edited or deleted.
