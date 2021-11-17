@@ -61,12 +61,12 @@
 + has_many `products`
 + index on `user_id`
 + index on `product_id`
-
 ## Carts 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `order_id`           | integer   | not null, indexed, foreign key |
+has_many `order`
 ## Transactions 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
