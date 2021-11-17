@@ -16,7 +16,7 @@
   + `OrdersForm`
 + `/orders/:productId`
   + `OrderShow`
-+ `/products/:productId/edit`
++ `/orders/:productId/edit`
   + `OrderForm`
 + `/reviews/new`
   + `ReviewForm`
