@@ -70,6 +70,7 @@
 
 has_many `order`
 belongs_to `user`
+
 ## Transactions 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
