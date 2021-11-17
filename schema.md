@@ -50,8 +50,10 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
-| `user_id`            | integer   | not null, indexed, foreign key |
+| `product_name`       | string    | not null                       |
+| `price`              | string    | not null                       |
 | `quantity`           | integer   | not null                       |
+| `user_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `users`
@@ -63,8 +65,10 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
-| `user_id`            | string    | not null,indexed, foreign key  |
+| `product_name`       | string    | not null                       |
+| `price`              | string    | not null                       |
 | `quantity`           | integer   | not null                       |
+| `user_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `user`
