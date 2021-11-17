@@ -18,3 +18,15 @@
   + `ProductShow`
 + `/products/:productId/edit`
   + `ProductForm`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/:productId`
+  + `ReviewShow`
++ `/reviews/:productId/edit`
+  + `ReviewForm`
++ `/transactions/new`
+  + `TransactionForm`
++ `/transactions/:productId`
+  + `TransactionShow`
++ `/transactions/:productId/edit`
+  + `TransactionForm`
