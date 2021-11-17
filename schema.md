@@ -21,7 +21,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `product_name`       | string    | not null                       |
 | `description`        | string    | not null                       |
-| `price`              | string    | not null                       |
+| `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
 | `seller_id`          | integer   | not null, indexed, unique      |
 | `created_at`         | datetime  | not null                       |
@@ -52,7 +52,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
 | `product_name`       | string    | not null                       |
-| `price`              | string    | not null                       |
+| `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
 | `user_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -67,7 +67,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
 | `product_name`       | string    | not null                       |
-| `price`              | string    | not null                       |
+| `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
 | `user_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
