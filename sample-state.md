@@ -1,37 +1,56 @@
 ```js
 {
   entities: {
-    products: {
-      1: {
-        id: 1,
-        name: "Apple Watch",
-        description,
-        images: array,
-        price,
-        brand,
-        userId: 11,
-      }
-    },
     users: {
       11: {
         id: 11,
-        username: "peeped",       
+        username: "peeped",
+        email: "lfaksdjf@gmail.com",
+        passwordDigest: "sdjfalksjdfhalsd",
+        sessionToken: "fadfasd"
       }
     },
+    products: {
+      1: {
+        id: 1,
+        productName: "Apple Watch",
+        description: " ",
+        price: 5,
+        quantity: 5,
+        sellerId: 11
+      }
+    ...more
+    },
+   
     reviews: {
         1: {
-           id: 1, 
-           userId: 2,
-           productId: 1
-        }
+           id: 1,
+           productId: 1,
+           score: 4,
+           body: "this app is so good",
+           userId: 2        }
+    ...more
     },
-    cart: {
+    carts: {
         1: {
            id: 1, 
+           productId: 1,
+           productName: "Apple Watch",
+           price: 5,
+           quantity: 4,
            userId: 2,
-           productId: 1
         }
     },
+    transactions: {
+        1: {
+           id: 1, 
+           productId: 1,
+           productName: "Apple Watch",
+           price: 5,
+           quantity: 4,
+           userId: 2,
+        }
+    }
 
   },
   ui: {
