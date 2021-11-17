@@ -66,6 +66,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `order_id`           | integer   | not null, indexed, foreign key |
+
 has_many `order`
 ## Transactions 
 | column name          | data type | details                        |
