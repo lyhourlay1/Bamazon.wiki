@@ -68,8 +68,8 @@
 | `order_id`           | integer   | not null, indexed, foreign key |
 | `user_id`            | integer   | not null, indexed, foreign key |
 
-has_many `order`
-belongs_to `user`
++ has_many `order`
++ belongs_to `user`
 
 ## Transactions 
 | column name          | data type | details                        |
