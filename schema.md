@@ -15,7 +15,7 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-## products
+## Products
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -70,6 +70,7 @@
 | `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
 | `user_id`            | string    | not null, indexed, foreign key |
+| `status`             | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `user`
