@@ -17,7 +17,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `product name`       | string    | not null                       |
+| `product_name`       | string    | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -41,13 +41,14 @@
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-
++ `user_id` references `users`  
++ `product_id` references `products`
 ## user's transaction 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `product_id`         | string    | not null,indexed, foreign key                      |
+| `product_id`         | string    | not null,indexed, foreign key  |
+| `user_id`         | string    | not null,indexed, foreign key  |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-+ `user_id` references `users`  
-+ `product_id` references `products`
+
