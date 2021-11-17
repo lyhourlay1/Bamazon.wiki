@@ -20,6 +20,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `product_name`       | string    | not null                       |
+| `description`        | string    | not null                       |
 | `price`              | string    | not null                       |
 | `quantity`           | integer   | not null                       |
 | `seller_id`          | integer   | not null, indexed, unique      |
