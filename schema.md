@@ -23,14 +23,14 @@
 | `description`        | string    | not null                       |
 | `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
-| `seller_id`          | integer   | not null, indexed, unique      |
+| `seller_name`        | string    | not null, indexed, unique      |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `cart`
 + belongs_to `transaction`
 + index on `seller_id, unique: true`
 + `id` references `product_id`
-+ `seller_id` references `user who sells the product`  
++ `seller_name` references `Company who sells the product`  
 + `quantity` references `available number of the product`  
 
 ## Reviews
