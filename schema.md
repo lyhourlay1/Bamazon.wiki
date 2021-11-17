@@ -57,7 +57,7 @@
 | `user_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-+ belongs_to `users`
++ belongs_to `carts`
 + has_many `products`
 + index on `user_id`
 + index on `product_id`
@@ -68,6 +68,7 @@
 | `order_id`           | integer   | not null, indexed, foreign key |
 
 has_many `order`
+belongs_to `user`
 ## Transactions 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
