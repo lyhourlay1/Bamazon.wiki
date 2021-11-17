@@ -12,12 +12,12 @@
   + `ProfileComponent`
   + `ProductIndex`
     + `ProductIndexItem`
-+ `/products/new`
-  + `ProductForm`
-+ `/products/:productId`
-  + `ProductShow`
++ `/orders/new`
+  + `OrdersForm`
++ `/orders/:productId`
+  + `OrderShow`
 + `/products/:productId/edit`
-  + `ProductForm`
+  + `OrderForm`
 + `/reviews/new`
   + `ReviewForm`
 + `/reviews/:productId`
@@ -26,7 +26,11 @@
   + `ReviewForm`
 + `/transactions/new`
   + `TransactionForm`
-+ `/transactions/:productId`
++ `/transactions/:id`
   + `TransactionShow`
-+ `/transactions/:productId/edit`
-  + `TransactionForm`
++ `/transactions`
+  + `ProductIndexItem`
++ `/carts/:cartId`
+  + `CartShow`
++ `/carts/:productId/edit`
+  + `CartForm`
