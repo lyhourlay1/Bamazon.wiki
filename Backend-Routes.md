@@ -24,5 +24,14 @@
 ### `cart`
 + `POST /api/carts` - add a product to the user's cart
 + `DELETE /api/carts/:id` - remove the product from the user's cart
++ `PATCH /api/products/:id` - edit the quantity of the product in the cart
+
+### `reviews`
++ `GET /api/reviews` - returns all reviews 
++ `GET /api/reviews/:id` - returns a specific review 
++ `POST /api/reviews ` - creates a review 
++ `PATCH /api/reviews/:id` - edit the edit info
++ `DELETE /api/reviews/:id` - remove the review from site
+
 
 Note: cart does not include a `GET` route because we will have these routes render the `api/carts/show.json.jbuilder` view. See [Sample State](sample-state). 
