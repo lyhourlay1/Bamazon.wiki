@@ -1,5 +1,5 @@
 # Postgres Database Schema
-## users
+## Users
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -32,7 +32,7 @@
 + `seller_id` references `user who sells the product`  
 + `quantity` references `available number of the product`  
 
-## reviews
+## Reviews
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -45,7 +45,7 @@
 + belongs_to `users`
 + `user_id` references `users`  
 + `product_id` references `products`
-## cart 
+## Carts 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -58,7 +58,7 @@
 + has_many `products`
 + index on `user_id`
 + index on `product_id`
-## transaction 
+## Transactions 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
