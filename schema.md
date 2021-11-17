@@ -51,7 +51,6 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
-| `product_name`       | string    | not null                       |
 | `cart_id`            | string    | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -63,7 +62,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `order_id`           | integer   | not null, indexed, foreign key |
+| `order_id`           | integer   | indexed, foreign key           |
 | `user_id`            | integer   | foreign key                    |
 
 + has_many `order`
@@ -73,15 +72,12 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `product_id`         | integer   | not null, indexed, foreign key |
-| `product_name`       | string    | not null                       |
-| `price`              | integer   | not null                       |
-| `quantity`           | integer   | not null                       |
+| `order_id`           | integer   | not null, indexed, foreign key |
 | `user_id`            | string    | not null, indexed, foreign key |
 | `status`             | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `user`
-+ has_many `products`
++ has_many `orders`
 + index on `user_id`
 + index on `product_id`
