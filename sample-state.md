@@ -5,9 +5,7 @@
       11: {
         id: 11,
         username: "peeped",
-        email: "lfaksdjf@gmail.com",
-        passwordDigest: "sdjfalksjdfhalsd",
-        sessionToken: "fadfasd"
+        email: "lfaksdjf@gmail.com"
       }
     },
     products: {
@@ -17,9 +15,8 @@
         description: " ",
         price: 5,
         quantity: 5,
-        sellerId: 11
+        sellerName: Walmart
       }
-    ...more
     },
     reviews: {
         1: {
@@ -29,7 +26,6 @@
            body: "this app is so good",
            userId: 2 
          }
-    ...more
     },
     orders: {
         1: {
