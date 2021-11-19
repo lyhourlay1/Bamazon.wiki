@@ -21,10 +21,17 @@
 + `PATCH /api/products/:id` - edit the product info
 + `DELETE /api/products/:id` - remove the product from site
 
-### `cart`
-+ `POST /api/carts` - add a product to the user's cart
-+ `DELETE /api/carts/:id` - remove the product from the user's cart
-+ `PATCH /api/products/:id` - edit the quantity of the product in the cart
+### `orders`
++ `GET /api/orders` - returns all orders 
++ `GET /api/orders/:id` - returns a specific order
++ `POST /api/orders ` - creates a order 
++ `PATCH /api/orders/:id` - edit the order info
++ `DELETE /api/orders/:id` - remove the order from site
+
+### `carts`
++ `POST /api/carts` - create a cart
++ `DELETE /api/carts/:id` - remove the cart
++ `PATCH /api/carts/:id` - edit the order in the cart
 
 ### `reviews`
 + `GET /api/reviews` - returns all reviews 
