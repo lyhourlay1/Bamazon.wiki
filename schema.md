@@ -51,7 +51,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `product_id`         | integer   | not null, indexed, foreign key |
-| `cart_id`            | string    | not null, indexed, foreign key |
+| `cart_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + belongs_to `carts`
@@ -73,7 +73,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `order_id`           | integer   | not null, indexed, foreign key |
-| `user_id`            | string    | not null, indexed, foreign key |
+| `user_id`            | integer   | not null, indexed, foreign key |
 | `status`             | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
